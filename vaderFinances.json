@@ -1,0 +1,210 @@
+{
+  "balance": {
+    "current": 1520000,
+    "income": 500000,
+    "expenses": 400000
+  },
+  "transactions": [
+    {
+      "name": "Emperor Palpatine",
+      "category": "Income",
+      "date": "2025-08-10T12:00:00Z",
+      "amount": 50000,
+      "recurring": true
+    },
+    {
+      "name": "Death Star Shipyards",
+      "category": "Maintenance",
+      "date": "2025-09-01T08:00:00Z",
+      "amount": -250000,
+      "recurring": false
+    },
+    {
+      "name": "Boba Fett",
+      "category": "Bounty",
+      "date": "2025-08-28T10:00:00Z",
+      "amount": -15000,
+      "recurring": false
+    },
+    {
+      "name": "Cape Dry-Cleaning",
+      "category": "Personal Care",
+      "date": "2025-08-15T09:00:00Z",
+      "amount": -1200,
+      "recurring": true
+    },
+    {
+      "name": "Luke Skywalker",
+      "category": "Family",
+      "date": "2025-07-29T14:00:00Z",
+      "amount": -100,
+      "recurring": false
+    },
+    {
+      "name": "Imperial Payroll",
+      "category": "Income",
+      "date": "2025-08-05T09:00:00Z",
+      "amount": 30000,
+      "recurring": true
+    },
+    {
+      "name": "TIE Fighter Parts",
+      "category": "Maintenance",
+      "date": "2025-08-03T15:30:00Z",
+      "amount": -75000,
+      "recurring": false
+    },
+    {
+      "name": "Sith Holocron Vendor",
+      "category": "Shopping",
+      "date": "2025-07-30T11:00:00Z",
+      "amount": -56000,
+      "recurring": false
+    },
+    {
+      "name": "Imperial Shipyards",
+      "category": "Maintenance",
+      "date": "2025-07-25T10:15:00Z",
+      "amount": -125000,
+      "recurring": false
+    },
+    {
+      "name": "Boba Fett",
+      "category": "Bounty",
+      "date": "2025-07-20T16:00:00Z",
+      "amount": -20000,
+      "recurring": false
+    },
+    {
+      "name": "Cape Dry-Cleaning",
+      "category": "Personal Care",
+      "date": "2025-07-15T09:30:00Z",
+      "amount": -1200,
+      "recurring": true
+    },
+    {
+      "name": "Emperor Palpatine",
+      "category": "Income",
+      "date": "2025-07-10T12:00:00Z",
+      "amount": 50000,
+      "recurring": true
+    },
+    {
+      "name": "Luke Skywalker",
+      "category": "Family",
+      "date": "2025-07-05T14:00:00Z",
+      "amount": -100,
+      "recurring": false
+    },
+    {
+      "name": "Death Star Power Supply",
+      "category": "Bills",
+      "date": "2025-07-01T08:00:00Z",
+      "amount": -50000,
+      "recurring": true
+    },
+    {
+      "name": "Imperial Academy Fees",
+      "category": "Education",
+      "date": "2025-06-28T09:00:00Z",
+      "amount": -25000,
+      "recurring": true
+    },
+    {
+      "name": "Sith Meditation Chamber",
+      "category": "Personal Care",
+      "date": "2025-06-25T12:00:00Z",
+      "amount": -3000,
+      "recurring": false
+    },
+    {
+      "name": "TIE Fighter Fuel",
+      "category": "Maintenance",
+      "date": "2025-06-20T14:00:00Z",
+      "amount": -20000,
+      "recurring": false
+    },
+    {
+      "name": "Bounty Payment – Rebel Scout",
+      "category": "Bounty",
+      "date": "2025-06-18T10:00:00Z",
+      "amount": -10000,
+      "recurring": false
+    },
+    {
+      "name": "Cape Dry-Cleaning",
+      "category": "Personal Care",
+      "date": "2025-06-15T09:00:00Z",
+      "amount": -1200,
+      "recurring": true
+    },
+    {
+      "name": "Emperor Palpatine",
+      "category": "Income",
+      "date": "2025-06-10T12:00:00Z",
+      "amount": 50000,
+      "recurring": true
+    }
+  ],
+  "budgets": [
+    { "category": "Maintenance", "maximum": 1000000, "theme": "#277C78" },
+    { "category": "Bounty", "maximum": 50000, "theme": "#82C9D7" },
+    { "category": "Personal Care", "maximum": 5000, "theme": "#F2CDAC" },
+    { "category": "Family", "maximum": 1000, "theme": "#626070" },
+    { "category": "Education", "maximum": 50000, "theme": "#826CB0" },
+    { "category": "Bills", "maximum": 100000, "theme": "#FFB347" },
+    { "category": "Shopping", "maximum": 100000, "theme": "#FF6961" }
+  ],
+  "pots": [
+    {
+      "name": "Death Star Maintenance",
+      "target": 5000000,
+      "total": 1250000,
+      "theme": "#277C78"
+    },
+    {
+      "name": "Sith Holocron Collection",
+      "target": 200000,
+      "total": 56000,
+      "theme": "#626070"
+    },
+    {
+      "name": "Cape Dry-Cleaning",
+      "target": 10000,
+      "total": 4200,
+      "theme": "#82C9D7"
+    },
+    {
+      "name": "Bounty Fund",
+      "target": 50000,
+      "total": 35000,
+      "theme": "#F2CDAC"
+    },
+    {
+      "name": "Sith Meditation Chamber",
+      "target": 5000,
+      "total": 3000,
+      "theme": "#826CB0"
+    }
+  ],
+  "recurringBills": [
+    {
+      "name": "Death Star Power Supply",
+      "amount": 50000,
+      "frequency": "monthly",
+      "next_due": "2025-10-01"
+    },
+    {
+      "name": "Imperial Academy Fees",
+      "amount": 25000,
+      "frequency": "monthly",
+      "next_due": "2025-10-05"
+    },
+    {
+      "name": "Cape Dry-Cleaning",
+      "amount": 1200,
+      "frequency": "monthly",
+      "next_due": "2025-10-15"
+    }
+  ]
+}

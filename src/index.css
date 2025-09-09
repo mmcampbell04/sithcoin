@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap");
+@import "tailwindcss";
+
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@theme {
+  --font-family-zen: "Zen Dots", cursive;
+  --color-main: #b5b7b7;
+  --spacing: 1rem;
+}
+
+body {
+  color: var(--color-main);
+}
