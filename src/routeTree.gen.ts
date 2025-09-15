@@ -11,11 +11,11 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as DashboardRouteImport } from './routes/_dashboard'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as DashboardTransactionsRouteImport } from './routes/_dashboard.transactions'
-import { Route as DashboardPotsRouteImport } from './routes/_dashboard.pots'
-import { Route as DashboardOverviewRouteImport } from './routes/_dashboard.overview'
-import { Route as DashboardBudgetsRouteImport } from './routes/_dashboard.budgets'
-import { Route as DashboardBillsRouteImport } from './routes/_dashboard.bills'
+import { Route as DashboardTransactionsRouteImport } from './routes/_dashboard/transactions'
+import { Route as DashboardPotsRouteImport } from './routes/_dashboard/pots'
+import { Route as DashboardOverviewRouteImport } from './routes/_dashboard/overview'
+import { Route as DashboardBudgetsRouteImport } from './routes/_dashboard/budgets'
+import { Route as DashboardBillsRouteImport } from './routes/_dashboard/bills'
 
 const DashboardRoute = DashboardRouteImport.update({
   id: '/_dashboard',
